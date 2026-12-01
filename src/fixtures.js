@@ -1,6 +1,6 @@
 import { fetchApiSports, fetchPwhl } from './metadata-sources.js';
 
-const TIME_ZONE = 'America/Toronto';
+const TIME_ZONE = 'Asia/Cyprus';
 const FIXTURE_SPORTS = [
   '', 'Soccer', 'Ice Hockey', 'Fighting', 'Boxing', 'Tennis', 'Motorsport', 'Rugby', 'Volleyball', 'Darts'
 ];
